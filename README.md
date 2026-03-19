@@ -1,0 +1,1 @@
+FixnGo public release assets
